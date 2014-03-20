@@ -5,7 +5,7 @@ OpenVZ
 vzctl stop 100 || true
 vzctl destroy 100 || true
 vzctl create 100 --ostemplate ubuntu-14.04-amd64-cloudimg --hostname test --ipadd 176.31.82.126 --config default
-vzctl set 100 --cpus 2 --ram 4G
+vzctl set 100 --cpus 2 --ram 4G --save
 vzctl start 100
 vzctl enter 100
 cat /var/log/cloud-init-output.log
