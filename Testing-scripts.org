@@ -8,7 +8,7 @@ vzctl create 100 --ostemplate ubuntu-14.04-amd64-cloudimg --hostname test --ipad
 vzctl set 100 --cpus 2 --ram 4G --save
 vzctl start 100
 vzctl enter 100
-cat /var/log/cloud-init-output.log
+#cat /var/log/cloud-init-output.log
 ```
 
 /etc/vz/conf/ve-default.conf-sample 
