@@ -1,1 +1,1 @@
-Powered by [Spigu.net](https://spigu.net) Team
+Powered by [Spigu.net](https://spigu.net) Team | [Get OTS Hosting Service with support] (https://otland.net/threads/ots-hosting-service-any-tfs-otserv-ddos-protection.141037) | Visit our [Otland Threatd](https://otland.net/threads/simple-all-in-one-from-nothing-to-a-fully-working-dedicated-server-on-ubuntu.212117)
