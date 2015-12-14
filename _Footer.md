@@ -1,0 +1,1 @@
+Powered by [Spigu.net](https://spigu.net) Team
