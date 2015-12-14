@@ -1,5 +1,27 @@
-Welcome to the otshosting-provisioning wiki!
+# Welcome
+Welcome to our wiki! Here you will find useful tutorials and guides on how to manage your OTS server.
+This applies to systems delivered by from our [OTS Hosting Service](https://otland.net/threads/ots-hosting-service-any-tfs-otserv-ddos-protection.141037/) as well as systems provisioned with our [setup script](https://otland.net/threads/simple-all-in-one-from-nothing-to-a-fully-working-dedicated-server-on-ubuntu.212117/).
+This guide has multiple sections that will answer most of your questions and explain how to efficiently run your server!
 
-Check out [Testing scripts](Testing scripts)!
+# Beginners guide
+* SSH/SFTP - How to connect (PuTTY, WinSCP)
+* Where is what - important files and directories
+* Simple server management
+* List of useful commands
+* I want to send a file/directory to my friend (transfer.sh)
+* I want to back up my files and database
 
-Demo (log) available [here](Demo).
+# Advanced guides
+* How to run TFS/OTServ compiled for Windows
+* How to run multiple TFS/OTServ on a single server
+* How to restore MySQL database backup
+
+# FAQ
+* What is preinstalled on my OTS Hosting Service?
+* Website: I need to deny access to directory but .htaccess doesn't work
+* Website: I see "PHP Notices" and/or "PHP Warnings"
+* How to find out what is eating up my disk space?
+
+# Old/obsolete
+* Check out [Testing scripts](Testing scripts) <-- OpenVZ containers
+* Demo (log) available [here](Demo) <-- previous upstart version
