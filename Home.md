@@ -6,7 +6,7 @@ This guide has multiple sections that will answer most of your questions and exp
 This guide applies to services installed after December 14, 2015.
 
 # Beginners guide
-* SSH - How to connect (via Google Chrome)
+* [[SSH - How to connect (via Google Chrome)|SSH-How-to-connect-(via-Google-Chrome)]]
 * SSH - How to connect (PuTTY)
 * SFTP - How to download/upload files (WinSCP)
 * How to edit files via console
