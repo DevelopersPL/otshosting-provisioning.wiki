@@ -5,6 +5,7 @@ This guide has multiple sections that will answer most of your questions and exp
 
 # Beginners guide
 * SSH/SFTP - How to connect (PuTTY, WinSCP)
+* How to edit files via console
 * Where is what - important files and directories
 * Simple server management
 * List of useful commands
@@ -21,6 +22,8 @@ This guide has multiple sections that will answer most of your questions and exp
 * Website: I need to deny access to directory but .htaccess doesn't work
 * Website: I see "PHP Notices" and/or "PHP Warnings"
 * How to find out what is eating up my disk space?
+* How to modify php.ini
+* How to change server timezone
 
 # Old/obsolete
 * Check out [Testing scripts](Testing scripts) <-- OpenVZ containers
