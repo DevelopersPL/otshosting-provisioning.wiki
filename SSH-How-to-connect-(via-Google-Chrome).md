@@ -7,7 +7,7 @@
 ![SSH configuration](http://i.dondaniello.com/2015-12-14_15-09-12_E3v4.png)
 
 * When asked about host key confirmation, type in ```yes``` and pres **Enter**
-* When asked about password, copy your password and paste it by pressing **SHIFT + INSERT** keys or type it in manually
+* When asked about password, copy your password and paste it by pressing **SHIFT + INSERT** keys or type it in manually. **The password you paste or type will NOT be visible. Just trust it is there and press Enter.**
 
 ![login-password](http://i.dondaniello.com/2015-12-14_15-13-09_H73X.png)
 
