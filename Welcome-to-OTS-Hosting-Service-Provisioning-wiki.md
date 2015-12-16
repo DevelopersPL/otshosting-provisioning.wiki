@@ -1,4 +1,3 @@
-# Welcome
 Welcome to our wiki! Here you will find useful tutorials and guides on how to manage your OTS server.
 This applies to systems delivered by from our [OTS Hosting Service](https://otland.net/threads/ots-hosting-service-any-tfs-otserv-ddos-protection.141037/) as well as systems provisioned with our [setup script](https://otland.net/threads/simple-all-in-one-from-nothing-to-a-fully-working-dedicated-server-on-ubuntu.212117/).
 This guide has multiple sections that will answer most of your questions and explain how to efficiently run your server!
@@ -7,7 +6,7 @@ This guide applies to services installed after December 14, 2015.
 
 # Beginners guide
 * [[SSH - How to connect (via Google Chrome)|SSH-How-to-connect-(via-Google-Chrome)]]
-* SSH - How to connect (PuTTY)
+* [[SSH - How to connect (PuTTY)|SSH-How-to-connect-(via-PuTTY)]]
 * SFTP - How to download/upload files (WinSCP)
 * How to edit files via console
 * Where is what - important files and directories
