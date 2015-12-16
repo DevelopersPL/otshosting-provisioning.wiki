@@ -1,5 +1,3 @@
-# Connecting via SSH to the server using Google Chrome
-
 1. Install SSH (Secure Shell) client [here](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo)
 1. Open the SSH client from your Chrome Apps (or go to URL: chrome-extension://pnhechapfaindjhompbnflcldabbghjo/html/nassh.html)
 1. Configure SSH connection:  
