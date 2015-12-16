@@ -1,5 +1,6 @@
 1. Install SSH (Secure Shell) client [here](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo)
-1. Open the SSH client from your Chrome Apps (or go to URL: chrome-extension://pnhechapfaindjhompbnflcldabbghjo/html/nassh.html)
+1. Open the SSH client from your Chrome Apps  
+  (go to URL: chrome-extension://pnhechapfaindjhompbnflcldabbghjo/html/nassh.html)
 1. Configure SSH connection:  
   ![SSH configuration](http://i.dondaniello.com/2015-12-14_15-09-12_E3v4.png)
 1. When asked about host key confirmation, type in ```yes``` and pres **Enter**
