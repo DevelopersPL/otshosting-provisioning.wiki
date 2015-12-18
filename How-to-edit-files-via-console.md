@@ -9,6 +9,7 @@ The syntax to edit a file directly from command prompt is as follows:
 Then you can simply edit the file and use one of many hotkeys you see at the bottom of the screen:
 * F2 - save file
 * F4 - open replace menu
+* F7 - search for text in file
 * F8 - delete whole line
 * F10 - exit mc/mcedit
 
