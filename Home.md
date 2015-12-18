@@ -13,7 +13,7 @@ This guide applies to services installed after December 14, 2015.
 * Where is what - important files and directories
 * Simple server management
 * List of useful commands
-* I want to send a file/directory to my friend (transfer.sh)
+* [[I want to send/receive a file/directory to/from my friend (transfer.sh)|I-want-to-send-receive-a-file-directory-to-from-my-friend]]
 * I want to back up my files and database
 
 # Advanced guides
