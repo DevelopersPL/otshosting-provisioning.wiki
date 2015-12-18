@@ -1,6 +1,6 @@
 You do not always need to download files to your machine via WinSCP, edit the and upload them back!
 
-There is an easy way to edit files directly on the server with one of many command-line files editors.  
+There is an easy way to edit files directly on the server with one of many command-line files editors.
 Many people use [nano](https://en.wikipedia.org/wiki/GNU_nano), [vi](https://en.wikipedia.org/wiki/Vi) or [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)). However, we recommending trying **mcedit**, which is part of [**mc**](https://en.wikipedia.org/wiki/Midnight_Commander) - a great command-line file browser.
 
 The syntax to edit a file directly from command prompt is as follows:
