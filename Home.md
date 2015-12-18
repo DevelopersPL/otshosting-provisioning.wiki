@@ -9,7 +9,7 @@ This guide applies to services installed after December 14, 2015.
 * [[SSH - How to connect (via Google Chrome)|SSH-How-to-connect-(via-Google-Chrome)]]
 * [[SSH - How to connect (via PuTTY)|SSH-How-to-connect-(via-PuTTY)]]
 * [[SFTP - How to download/upload files (WinSCP)|SFTP-How-to-download-upload-files-(WinSCP)]]
-* How to edit files via console
+* [[How to edit files via console|How-to-edit-files-via-console]]
 * Where is what - important files and directories
 * Simple server management
 * List of useful commands
