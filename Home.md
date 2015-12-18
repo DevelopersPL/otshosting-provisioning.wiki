@@ -5,7 +5,7 @@ This guide has multiple sections that will answer most of your questions and exp
 
 This guide applies to services installed after December 14, 2015.
 
-# Beginners guide
+# Beginner's guide
 * [[SSH - How to connect (via Google Chrome)|SSH-How-to-connect-(via-Google-Chrome)]]
 * [[SSH - How to connect (via PuTTY)|SSH-How-to-connect-(via-PuTTY)]]
 * [[SFTP - How to download/upload files (WinSCP)|SFTP-How-to-download-upload-files-(WinSCP)]]
@@ -14,7 +14,7 @@ This guide applies to services installed after December 14, 2015.
 * Simple server management
 * List of useful commands
 * [[I want to send/receive a file/directory to/from my friend (transfer.sh)|I-want-to-send-receive-a-file-directory-to-from-my-friend]]
-* I want to back up my files and database
+* [[I want to back up my files and database|I-want-to-back-up-my-files-and-database]]
 
 # Advanced guides
 * How to run TFS/OTServ compiled for Windows
