@@ -11,7 +11,8 @@ Then you can simply edit the file and use one of many hotkeys you see at the bot
 * F4 - open replace menu
 * F7 - search for text in file
 * F8 - delete whole line
-* F10 - exit mc/mcedit
+* F10 - exit mc/mcedit  
+See reference: https://www.midnight-commander.org/wiki/doc/editor/hotkeys
 
 Other tricks:
 * Select text with mouse - copy to clipboard
@@ -38,4 +39,5 @@ Useful hotkeys:
 * F10 - quit
 * CTRL+O - open shell in current directory
 * CTRL+S and start typing - search for a filename in current directory
-* Alt+C and type path - go to directory
+* Alt+C and type path - go to directory  
+See reference: https://www.midnight-commander.org/wiki/doc/filePanels/hotkeys
