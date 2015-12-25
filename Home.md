@@ -10,7 +10,7 @@ This guide applies to services installed after December 14, 2015.
 * [[SSH - How to connect (via PuTTY)|SSH-How-to-connect-(via-PuTTY)]]
 * [[SFTP - How to download/upload files (WinSCP)|SFTP-How-to-download-upload-files-(WinSCP)]]
 * [[How to edit files via console|How-to-edit-files-via-console]]
-* Where is what - important files and directories
+* [[Where is what - important files and directories|Where-is-what-important-files-and-directories]]
 * [[Simple server management|Simple-server-management]]
 * List of useful commands
 * [[I want to send/receive a file/directory to/from my friend (transfer.sh)|I-want-to-send-receive-a-file-directory-to-from-my-friend]]
