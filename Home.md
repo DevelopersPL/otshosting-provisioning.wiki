@@ -12,7 +12,7 @@ This guide applies to services installed after December 14, 2015.
 * [[How to edit files via console|How-to-edit-files-via-console]]
 * [[Where is what - important files and directories|Where-is-what-important-files-and-directories]]
 * [[Simple server management|Simple-server-management]]
-* List of useful commands
+* [[List of useful commands|List-of-useful-commands]]
 * [[I want to send/receive a file/directory to/from my friend (transfer.sh)|I-want-to-send-receive-a-file-directory-to-from-my-friend]]
 * [[I want to back up my files and database|I-want-to-back-up-my-files-and-database]]
 
