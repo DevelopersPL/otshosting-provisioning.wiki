@@ -2,8 +2,12 @@
 * `stop <unit>` (eg. `stop tfs`) - stop service (as a user)
 * `restart <unit>` (eg. `restart tfs`) - restart service (as a user)
 * `status <unit>` (eg. `status tfs`) - show status for a service (as a user)
+* `serverip` (otsmanager bash alias) - show server IP
+* `duedate` (otsmanager bash alias) - show server expiration date
 * `mc` - midnight commander
 * `nano` - another file editor
+* `df -h` - show disk usage
+* `du -hs /home` - count disk usage for directory `/home`
 * `crontab -e` - edit cron jobs
 * `sudo <command>` - execute <command> as root
 * `sudo reboot` - reboot whole server
