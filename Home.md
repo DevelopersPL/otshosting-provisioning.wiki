@@ -19,7 +19,7 @@ This guide applies to services installed after December 14, 2015.
 # Advanced guides
 * [[How to run TFS/OTServ compiled for Windows|How-to-run-TFS-OTServ-compiled-for-Windows]]
 * [[How to run multiple TFS/OTServ on a single server|How-to-run-multiple-TFS-OTServ-on-a-single-server]]
-* How to restore MySQL database backup
+* [[How to restore MySQL database backup|How-to-restore-MySQL-database-backup]]
 
 # FAQ
 * What is preinstalled on my OTS Hosting Service?
