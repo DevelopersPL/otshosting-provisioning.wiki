@@ -8,6 +8,7 @@
 * `nano` - another file editor
 * `df -h` - show disk usage
 * `du -hs /home` - count disk usage for directory `/home`
+* `netstat -lntp` - list ports and programs that are listening for TCP connections
 * `crontab -e` - edit cron jobs
 * `sudo <command>` - execute <command> as root
 * `sudo reboot` - reboot whole server
