@@ -4,13 +4,13 @@ _Note: if you restore a backup, you are restoring a full database. If you want t
 
 _For the purpose of this article, we assume the database we want to restore is called forgottenserver._
 
-1. First, you should take a backup of the existing state of database - just in case you want to go back.
+1. First, you should take a backup of the existing state of database - just in case you want to go back.  
   `mysqldump forgottenserver > current-forgottenserver.sql`
 
-1. Secondly, drop the database and create it again - this makes _forgottenserver_ an empty database.
+1. Secondly, drop the database and create it again - this makes _forgottenserver_ an empty database.  
   `mysql -e "drop database forgottenserver; create database forgottenserver;"`
 
-1. Finally, restore the database from backup (change the path to point to the backup file you want to restore):
+1. Finally, restore the database from backup (change the path to point to the backup file you want to restore):  
   `gunzip -c x.txt.gz /var/lib/automysqlbackup/daily/forgottenserver/forgottenserver_2015-12-20_00h50m.Sunday.sql.gz | mysql forgottenserver`
 
 You are done! Unless you see some errors, backup is now restored.
