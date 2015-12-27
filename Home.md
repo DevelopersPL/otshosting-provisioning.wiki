@@ -27,8 +27,4 @@ This guide applies to services installed after December 14, 2015.
 * Website: I see "PHP Notices" and/or "PHP Warnings"
 * How to find out what is eating up my disk space?
 * How to modify php.ini
-* How to change server timezone
-
-# Old/obsolete
-* Check out [Testing scripts](Testing scripts) <-- OpenVZ containers
-* Demo (log) available [here](Demo) <-- previous upstart version
+* [[How to change server timezone|How-to-change-server-timezone]]
