@@ -22,7 +22,7 @@ This guide applies to services installed after December 14, 2015.
 * [[How to restore MySQL database backup|How-to-restore-MySQL-database-backup]]
 
 # FAQ
-* What is preinstalled on my OTS Hosting Service?
+* [[What is preinstalled on my OTS Hosting Service?|What-is-preinstalled-on-my-OTS-Hosting-Service%3F]]
 * [[Website: I need to deny access to directory but .htaccess doesn't work|Website:-I-need-to-deny-access-to-directory-but-.htaccess-doesn't-work]]
 * [[Website: I see "PHP Notices" and/or "PHP Warnings"|Website:-I-see-"PHP-Notices"-and-or-"PHP-Warnings"]]
 * How to find out what is eating up my disk space?
