@@ -26,5 +26,5 @@ This guide applies to services installed after December 14, 2015.
 * Website: I need to deny access to directory but .htaccess doesn't work
 * Website: I see "PHP Notices" and/or "PHP Warnings"
 * How to find out what is eating up my disk space?
-* How to modify php.ini
+* [[How to modify php.ini|How-to-modify-php.ini]]
 * [[How to change server timezone|How-to-change-server-timezone]]
