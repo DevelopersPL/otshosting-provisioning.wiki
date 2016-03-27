@@ -17,6 +17,7 @@ This guide applies to services installed after December 14, 2015.
 * [[I want to back up my files and database|I-want-to-back-up-my-files-and-database]]
 
 # Advanced guides
+* [[How to compile custom OT server source|How-to-compile-custom-OT-server-source]]
 * [[How to run TFS/OTServ compiled for Windows|How-to-run-TFS-OTServ-compiled-for-Windows]]
 * [[How to run multiple TFS/OTServ on a single server|How-to-run-multiple-TFS-OTServ-on-a-single-server]]
 * [[How to restore MySQL database backup|How-to-restore-MySQL-database-backup]]
