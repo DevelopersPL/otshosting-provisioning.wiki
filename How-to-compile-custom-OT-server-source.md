@@ -10,6 +10,11 @@ Your server is preinstalled with latest TFS 1.X already.
 
 If you want to know how to do that manually, please see [the official guide](https://github.com/otland/forgottenserver/wiki/Compiling-on-Ubuntu).
 
+Compiling old/unsupported versions (e.g. r3884)
+===
+
+See [this guide](https://github.com/DSpeichert/tfs/wiki/Compile-curated-versions).
+
 Compiling TFS 0.X/theotxserver
 ===
 
