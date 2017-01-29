@@ -56,7 +56,7 @@ You can start following logs in realtime:
 ## Customizing datapack/executable path
 Chances are, you don't want to run the default TFS installation. You have two options:
 
-1. Delete ```/home/otsmanager/forgottenserver``` and put your datapack in the same place and the executable as ```/home/otsmanager/forgottenserver/build/tfs```
+1. Delete ```/home/otsmanager/forgottenserver``` and put your datapack in the same place and the executable as ```/home/otsmanager/forgottenserver/build/tfs``` OR
 1. Reconfigure ```tfs.service``` to reflect your directory and executable file.
 
 In order to go with the second option, you should edit ```/home/otsmanager/.config/systemd/user/tfs.service``` and set up working directory and binary path.
@@ -66,6 +66,7 @@ In order to go with the second option, you should edit ```/home/otsmanager/.conf
 Change the following two lines to reflect your path and binary
 > ExecStart=ExecStart=/home/otsmanager/ots/theforgottenserver  
 > WorkingDirectory=/home/otsmanager/ots
+
 Save the file (F2) and exit mcedit (F10).
 
 Now you need to reload systemd configuration:
