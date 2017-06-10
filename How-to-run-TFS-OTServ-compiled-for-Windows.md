@@ -19,7 +19,7 @@ You need to edit ```/home/otsmanager/.config/systemd/user/tfs.service``` and set
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
 > Type=forking  
-> ExecStart=ExecStart=/usr/bin/screen -d -m -L /usr/bin/wineconsole YurOTS.exe  
+> ExecStart=/usr/bin/wine YurOTS.exe  
 > WorkingDirectory=/home/otsmanager/ots
 
 Save the file (F2) and exit mcedit (F10).
@@ -30,7 +30,7 @@ Now you need to reload systemd configuration:
 And start "tfs" (the name "tfs" here refers to the filename in tfs.service):
 > otsmanager@176-31-89-137:~$ start tfs
 
-Check "tfs" log (this is different than the command to see log for a non-wine server):
-> otsmanager@176-31-89-137:~$ tail -n 100 -f ots/screenlog.0
+Check "tfs" log:
+> otsmanager@176-31-89-137:~$ follow tfs
 
 
