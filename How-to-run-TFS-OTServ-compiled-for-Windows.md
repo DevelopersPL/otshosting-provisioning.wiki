@@ -2,9 +2,9 @@
 
 You may have to install wine if it's not installed yet. Due to the amount of space used by wine (1.1 GB), we do not pre-install it on the OTS Hosting Service.
 
-> sudo dpkg --add-architecture i386
-> sudo aptitude update
-> echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
+> sudo dpkg --add-architecture i386  
+> sudo aptitude update  
+> echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections  
 > sudo aptitude -y install wine
 
 ## Test manually
@@ -19,8 +19,8 @@ You need to edit ```/home/otsmanager/.config/systemd/user/tfs.service``` and set
 > otsmanager@176-31-89-137:~$ mcedit /home/otsmanager/.config/systemd/user/tfs.service
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
-> Type=simple
-> ExecStart=/usr/bin/wine YurOTS.exe
+> Type=simple  
+> ExecStart=/usr/bin/wine YurOTS.exe  
 > WorkingDirectory=/home/otsmanager/ots
 
 Save the file (F2) and exit mcedit (F10).
