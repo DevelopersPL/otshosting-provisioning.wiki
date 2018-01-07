@@ -20,7 +20,7 @@ You need to edit ```/home/otsmanager/.config/systemd/user/tfs.service``` and set
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
 > Type=forking  
-> ExecStart=/usr/bin/wine YurOTS.exe  
+> ExecStart=/usr/bin/wineconsole YurOTS.exe  
 > WorkingDirectory=/home/otsmanager/ots
 
 Save the file (F2) and exit mcedit (F10).
