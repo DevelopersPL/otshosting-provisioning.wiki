@@ -2,8 +2,9 @@
 
 You may have to install wine if it's not installed yet. Due to the amount of space used by wine (1.1 GB), we do not pre-install it on the OTS Hosting Service.
 
-> sudo dpkg --add-architecture i386  
-> sudo aptitude update  
+> sudo dpkg --add-architecture i386
+> sudo aptitude update
+> echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
 > sudo aptitude -y install wine
 
 ## Test manually
