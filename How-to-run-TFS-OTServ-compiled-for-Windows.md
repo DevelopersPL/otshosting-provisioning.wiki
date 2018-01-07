@@ -19,7 +19,7 @@ You need to edit ```/home/otsmanager/.config/systemd/user/tfs.service``` and set
 > otsmanager@176-31-89-137:~$ mcedit /home/otsmanager/.config/systemd/user/tfs.service
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
-> Type=forking  
+> Type=simple  
 > ExecStart=/usr/bin/wineconsole YurOTS.exe  
 > WorkingDirectory=/home/otsmanager/ots
 
