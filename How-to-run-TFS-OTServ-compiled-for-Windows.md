@@ -5,7 +5,7 @@ You may have to install wine if it's not installed yet. Due to the amount of spa
 > sudo dpkg --add-architecture i386  
 > sudo aptitude update  
 > echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections  
-> sudo aptitude -y install wine
+> sudo aptitude -y install wine-development
 
 ## Test manually
 > otsmanager@176-31-89-137:~/ots$ wineconsole YurOTS.exe 
