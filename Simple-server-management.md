@@ -2,14 +2,14 @@ When you log in as _otsmanager_, you will see instructions like this:
 ```
 ===================   TFS commands   ===================
  If you run TFS with the following commands, it will auto restart.
-  Enable auto-start on boot:  enable tfs
- Disable auto-start on boot:  disable tfs
-                  Start TFS:  start tfs
-                   Stop TFS:  stop tfs
-                Restart TFS:  restart tfs
-        Check status of TFS:  status tfs
-          Show full TFS log:  log tfs (q to exit)
-         Follow TFS console:  follow tfs (CTRL+C to stop)
+  Enable auto-start on boot:  sudo systemctl enable tfs
+ Disable auto-start on boot:  sudo systemctl disable tfs
+                  Start TFS:  sudo systemctl start tfs
+                   Stop TFS:  sudo systemctl stop tfs
+                Restart TFS:  sudo systemctl restart tfs
+        Check status of TFS:  systemctl status tfs
+          Show full TFS log:  journalctl -u tfs (q to exit)
+         Follow TFS console:  journalctl -u tfs -f (CTRL+C to stop)
 
 ===================  Useful commands   ===================
 Update TFS to latest master:  updatetfs
