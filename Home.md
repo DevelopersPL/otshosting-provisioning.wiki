@@ -21,6 +21,7 @@ This guide applies to services installed after December 14, 2015.
 * [[How to run TFS/OTServ compiled for Windows|How-to-run-TFS-OTServ-compiled-for-Windows]]
 * [[How to run multiple TFS/OTServ on a single server|How-to-run-multiple-TFS-OTServ-on-a-single-server]]
 * [[How to restore MySQL database backup|How-to-restore-MySQL-database-backup]]
+* [[How to limit number of connections per IP|How-to-limit-number-of-connections-per-IP]]
 * [[Installing free Let's Encrypt SSL certificate|Installing-free-Let's-Encrypt-SSL-certificate]]
 
 # FAQ
