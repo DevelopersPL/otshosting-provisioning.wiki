@@ -3,9 +3,8 @@
 You may have to install wine if it's not installed yet. Due to the amount of space used by wine (1.1 GB), we do not pre-install it on the OTS Hosting Service.
 
 ```
-sudo dpkg --add-architecture i386
 sudo apt-get update
-sudo apt -y install wine32-development wine-development
+sudo apt -y install wine-development
 ```
 
 ## Test manually
