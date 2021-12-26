@@ -17,7 +17,7 @@ If everything works as expected and after a minute you see a console, you may pr
 
 You need to edit ```/etc/systemd/system/tfs.service``` and set up working directory and binary path.
 
-> otsmanager@176-31-89-137:~$ mcedit /etc/systemd/system/tfs.service
+> otsmanager@176-31-89-137:~$ sudo mcedit /etc/systemd/system/tfs.service
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
 > Type=simple  
