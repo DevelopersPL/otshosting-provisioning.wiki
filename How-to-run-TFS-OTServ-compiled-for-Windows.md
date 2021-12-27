@@ -3,9 +3,12 @@
 You may have to install wine if it's not installed yet. Due to the amount of space used by wine (1.1 GB), we do not pre-install it on the OTS Hosting Service.
 
 ```
+sudo dpkg --add-architecture i386
 sudo apt-get update
-sudo apt -y install wine-development
+sudo apt -y install wine32-development wine-development
 ```
+
+This will allow you to run both 32-bit and 64-bit .exe files. Note that sometimes `wineconsole` yields better results than using `wine` directly.
 
 ## Test manually
 > otsmanager@176-31-89-137:~/ots$ wineconsole YurOTS.exe 
@@ -20,7 +23,7 @@ You need to edit ```/etc/systemd/system/tfs.service``` and set up working direct
 
 Add or change the following three lines if your .exe is /home/otsmanager/ots/YurOTS.exe
 > Type=simple  
-> ExecStart=/usr/bin/wine YurOTS.exe  
+> ExecStart=/usr/bin/wine YurOTS.exe
 > WorkingDirectory=/home/otsmanager/ots
 
 Save the file (F2) and exit mcedit (F10).
